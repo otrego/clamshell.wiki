@@ -4,7 +4,7 @@ Sensei's Library is a collaborative web site about and around the game of Go (al
 ### Notes: 
 1.  Below, in each Japanese proverb, Kanji characters are followed by their phonetic Hiragana form in parentheses ( ).
 2.  English translations immediately follow each Japanese proverb.
-3.  References in BLUE text are live links into Sensei'd Library.
+3.  References in BLUE text are live links to the details in Sensei's Library.
 4.  A new proverb will be added on a near weekly basis.
 # Proverbs on General Principles
 ##	碁(ご)は生(い)き物(もの)。 Go is a lifeform.  (...it often changes shapes through invasions, exchanges, counterplay to kikashi moves, mutual damage etc.)   See Sakata vs Takagawa:  https://senseis.xmp.net/?SakataVsTakagawa  
