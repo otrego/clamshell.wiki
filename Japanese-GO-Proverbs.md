@@ -6,8 +6,8 @@ Sensei's Library is a collaborative web site about and around the game of Go (al
 2.  English translations immediately follow each Japanese proverb.
 3.  References in BLUE text are live links into Sensei'd Library.
 4.  A new proverb will be added on a near weekly basis.
-# General Principles Proverbs
-##	碁(ご)は生(い)き物(もの) Go is a lifeform.  (...it often changes shapes through invasions, exchanges, counterplay to kikashi moves, mutual damage etc.)   See Sakata vs Takagawa:  https://senseis.xmp.net/?SakataVsTakagawa  
-##	碁(ご)は手順(てじゅん)なり Go is about order of play. (https://senseis.xmp.net/?OrderOfPlay/)
-## 	敵(てき)の急所(きゅうしょ)はわが急所(きゅうしょ)  or  敵(てき)の打(う)ちたいところに打(う)て The enemy's key point is yours. (https://senseis.xmp.net/?TheEnemysKeyPointIsYours)
+# Proverbs on General Principles
+##	碁(ご)は生(い)き物(もの)。 Go is a lifeform.  (...it often changes shapes through invasions, exchanges, counterplay to kikashi moves, mutual damage etc.)   See Sakata vs Takagawa:  https://senseis.xmp.net/?SakataVsTakagawa  
+##	碁(ご)は手順(てじゅん)なり。 Go is about order of play. (https://senseis.xmp.net/?OrderOfPlay/)
+## 	敵(てき)の急所(きゅうしょ)はわが急所(きゅうしょ)。  or  敵(てき)の打(う)ちたいところに打(う)て。 The enemy's key point is yours. (https://senseis.xmp.net/?TheEnemysKeyPointIsYours)
 
