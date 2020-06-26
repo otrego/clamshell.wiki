@@ -1,3 +1,3 @@
 Welcome to the clamshell wiki!
-# Table of Content Pages
-## 1. Japanese GO Proverbs, adding a new proverb each week.
+# Table of Contents Page
+## 1. Japanese GO Proverbs, adding a new GO proverb each week.
